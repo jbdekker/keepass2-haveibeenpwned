@@ -148,7 +148,7 @@ jobs:
           name: HaveIBeenPwned-mono
           path: dist/mono
 
-      - uses: softprops/action-gh-release@v3.0.4
+      - uses: softprops/action-gh-release@v3.0.5
         with:
           tag_name: ${{ needs.build.outputs.release_tag }}
           files: |
